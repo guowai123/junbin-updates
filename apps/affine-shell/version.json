@@ -1,13 +1,13 @@
 {
   "app": "affine-shell",
-  "version": "1.2.1",
-  "versionCode": 4,
+  "version": "1.2.2",
+  "versionCode": 5,
   "minVersionCode": 1,
-  "asset": "affine-shell-v1.2.1.apk",
-  "b64Path": "apps/affine-shell/releases/affine-shell-v1.2.1.apk.b64",
-  "sha256": "57ee771f8ec8f2aba3a0679023dc8e3f10cded7b418942b8d42ff7f8b951dd39",
-  "sizeBytes": 312080,
-  "b64SizeBytes": 421584,
-  "tag": "affine-shell-v1.2.1",
-  "releaseNotes": "AFFiNE 原生壳 v1.2.1：更新改直连公开库 raw 文件（下载 .apk.b64 本地解码校验安装），不再依赖 GitHub Release。覆盖升级，数据保留。"
+  "asset": "affine-shell-v1.2.2.apk",
+  "b64Path": "apps/affine-shell/releases/affine-shell-v1.2.2.apk.b64",
+  "sha256": "46cb2665417f29d4caaf57db9a5326469ba043c6849053329e2db69252d9c544",
+  "sizeBytes": 312848,
+  "b64SizeBytes": 422621,
+  "tag": "affine-shell-v1.2.2",
+  "releaseNotes": "AFFiNE 原生壳 v1.2.2：修「我的」App 与通知卡全部按钮点了没反应——桥调用在后台线程读 WebView 地址被系统拦截静默死亡，现改为 UI 线程维护可信状态、桥异常必回包。覆盖升级，数据保留。装好后回「我的」点「允许通知」即可。"
 }
