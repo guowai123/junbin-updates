@@ -1,13 +1,13 @@
 {
   "app": "affine-shell",
-  "version": "1.2.2",
-  "versionCode": 5,
+  "version": "1.2.3",
+  "versionCode": 6,
   "minVersionCode": 1,
-  "asset": "affine-shell-v1.2.2.apk",
-  "b64Path": "apps/affine-shell/releases/affine-shell-v1.2.2.apk.b64",
-  "sha256": "46cb2665417f29d4caaf57db9a5326469ba043c6849053329e2db69252d9c544",
-  "sizeBytes": 312848,
-  "b64SizeBytes": 422621,
-  "tag": "affine-shell-v1.2.2",
-  "releaseNotes": "AFFiNE 原生壳 v1.2.2：修「我的」App 与通知卡全部按钮点了没反应——桥调用在后台线程读 WebView 地址被系统拦截静默死亡，现改为 UI 线程维护可信状态、桥异常必回包。覆盖升级，数据保留。装好后回「我的」点「允许通知」即可。"
+  "asset": "affine-shell-v1.2.3.apk",
+  "b64Path": "apps/affine-shell/releases/affine-shell-v1.2.3.apk.b64",
+  "sha256": "a2d3002869fcc13cd4db1e02e24f6fd4b640a267c15f38d235d3e90a44e9dd56",
+  "sizeBytes": 313332,
+  "b64SizeBytes": 423274,
+  "tag": "affine-shell-v1.2.3",
+  "releaseNotes": "AFFiNE 原生壳 v1.2.3：修已装新版仍提示「有新版同版本号」——升级后旧的更新提示缓存没按新版本号复核，现启动与读状态时自动清除，同版/低版绝不弹窗，状态卡显示已是最新。覆盖升级，数据保留。"
 }
