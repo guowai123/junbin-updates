@@ -1,1 +1,11 @@
-{"app":"affine-shell"}
+{
+  "app": "affine-shell",
+  "version": "1.2.0",
+  "versionCode": 3,
+  "minVersionCode": 1,
+  "asset": "affine-shell-v1.2.0.apk",
+  "sha256": "b175693a671cf5f889ade3ed3aea07dae74aab72d8224cf5cb3c602539818107",
+  "sizeBytes": 310768,
+  "tag": "affine-shell-v1.2.0",
+  "releaseNotes": "AFFiNE 原生壳 v1.2.0：新增壳自更新（启动静默检查、「我的」可手动检查，下载后校验 sha256 再覆盖安装）。覆盖升级，数据保留。"
+}
