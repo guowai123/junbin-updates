@@ -1,13 +1,13 @@
 {
   "app": "affine-shell",
-  "version": "1.3.0",
-  "versionCode": 7,
+  "version": "1.3.1",
+  "versionCode": 8,
   "minVersionCode": 1,
-  "asset": "affine-shell-v1.3.0.apk",
-  "b64Path": "apps/affine-shell/releases/affine-shell-v1.3.0.apk.b64",
-  "sha256": "f7576df93a17b74b9f532940007479cd55f236d7c7c472f11dcb74027ad9d86f",
-  "sizeBytes": 328008,
-  "b64SizeBytes": 443099,
-  "tag": "affine-shell-v1.3.0",
-  "releaseNotes": "AFFiNE 原生壳 v1.3.0（桥接二期）：桌面小组件（今日待办计数+下一条+速记入口，长按桌面添加）、导出文件经 App 存到系统「下载」文件夹并显示路径、速记粘贴/复制/系统分享、番茄钟与口语练习保持亮屏；修桥调用异常必回响应。覆盖升级，数据保留。升级后请完全关闭 App 再打开。"
+  "asset": "affine-shell-v1.3.1.apk",
+  "b64Path": "apps/affine-shell/releases/affine-shell-v1.3.1.apk.b64",
+  "sha256": "596b085fe559acd0702184e15d7289aef783dd8414515eaa2ccecdfe116e40af",
+  "sizeBytes": 331672,
+  "b64SizeBytes": 448051,
+  "tag": "affine-shell-v1.3.1",
+  "releaseNotes": "AFFiNE 原生壳 v1.3.1（通知真响修复）：复习/待办/番茄提醒改高重要性渠道并显式带铃声+震动（旧渠道静音问题迁移新渠道），渠道被系统静音时网页会明示原因，排程回执如实区分精确/非精确/失败。覆盖升级，数据保留。升级后请完全关闭 App 再打开，再点「立即测试通知」听铃验证。"
 }
