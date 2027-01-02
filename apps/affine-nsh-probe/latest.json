@@ -1,0 +1,12 @@
+{
+  "id": "com.junbin.affine.nshprobe",
+  "version": "0.2.0",
+  "notes": "探针 v0.2.0：新增应用内更新（启动自动检查、检查更新按钮、发现新版弹窗、下载进度、校验后调系统安装器，只升不降）。首装请手动安装本版，之后可在应用内升级。\n",
+  "platforms": {
+    "android-aarch64": {
+      "url": "https://raw.githubusercontent.com/guowai123/junbin-updates/main/apps/affine-nsh-probe/releases/AFFiNE---0.2.0-android-aarch64.apk",
+      "sha256": "9f7a992e8b5234afaa08d7211aee79ec6dd4570bf7d0789b30c397f07d6c0250",
+      "size": 11068145
+    }
+  }
+}
